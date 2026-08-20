@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>rem vs em</title>
+  <style>
+     html {
+      font-size: 16px; /* 1rem = 16px */
+    } 
+
+    .contenedor {
+      font-size: 20px; /* 1em dentro de este contenedor = 20px */
+    }
+
+    .texto-em {
+      font-size: 1.5em; /* 1.5 * 20px = 30px */
+      color: blue;
+    }
+
+    .texto-rem {
+      font-size: 1.5rem; /* 1.5 * 16px = 24px */
+      color: green;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="contenedor">
+    <p class="texto-em">Este texto usa <strong>1.5em</strong> (depende del contenedor).</p>
+    <p class="texto-rem">Este texto usa <strong>1.5rem</strong> (depende del root).</p>
+  </div>
+
+</body>
+</html>
