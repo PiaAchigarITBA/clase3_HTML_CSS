@@ -37,21 +37,26 @@ Etiquetas a trabajar:
 4. **Imágenes**: `img` con `src` y `alt` obligatorio (accesibilidad + SEO + fallback si no carga).
 
 ### Etiquetas de Bloque(block-level):Ocupan todo el ancho disponible del contenedor padre (aunque el contenido sea corto):
-
+```
 <div>       <p>         <h1>...<h6>   <ul>  <ol>  <li>
 <header>    <nav>       <main>        <footer>
 <section>   <article>   <aside>
 <form>      <table>     <blockquote>  <hr>
+```
 
 ### Etiqueta Línea (inline):
 
+```
 <span>   <a>      <img>    <strong>   <em>
 <b>      <i>      <label>  <input>    <button>*
 <small>  <code>   <br>
+```
 
 ### Inline-block: se comporta como inline (no corta la línea, se acomoda al lado de otros) pero sí respeta width, height y margin/padding completos como un bloque.
 
+```
 <button> e <input>
+```
 
 ---
 
